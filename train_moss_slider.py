@@ -55,7 +55,7 @@ GROUPS = {
 SCORE_MAX = 10.0                # this score -> strength +1
 SCORE_MIN_PER_GROUP = True      # True: each group's lowest score -> -1. False: lowest score across all groups -> -1.
 
-TRANSFORMER_PATH = Path(r"path\to\moss_transformer.safetensors")  # MOSS-Image transformer checkpoint
+TRANSFORMER_PATH = DATA_DIR / "model" / "moss_image_sft_bf16.safetensors"  # MOSS-Image transformer checkpoint
 HF_REPO = "OpenMOSS-Team/MOSS-Image-Base"  # text encoder, tokenizer and VAE come from here
 
 OUTPUT_DIR = DATA_DIR / "output"
