@@ -1,0 +1,7 @@
+# Install torch first from the CUDA index:
+#   venv\Scripts\python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+transformers>=5.3
+diffusers>=0.38
+accelerate>=1.10
+safetensors>=0.6
+pillow>=10

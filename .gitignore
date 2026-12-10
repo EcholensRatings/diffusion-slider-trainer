@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Training data (score-named image folders)
+men/
+women/
+
+# Training outputs: LoRAs, cached embeddings, previews
+output/
+*.safetensors
