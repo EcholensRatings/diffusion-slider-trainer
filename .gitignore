@@ -9,4 +9,5 @@ women/
 
 # Training outputs: LoRAs, cached embeddings, previews
 output/
+model/
 *.safetensors
